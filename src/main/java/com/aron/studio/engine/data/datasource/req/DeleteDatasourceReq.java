@@ -3,7 +3,7 @@ package com.aron.studio.engine.data.datasource.req;
 import lombok.Data;
 
 @Data
-public class FeignTestReq {
+public class DeleteDatasourceReq {
 
-    private String req;
+    private String datasourceId;
 }
